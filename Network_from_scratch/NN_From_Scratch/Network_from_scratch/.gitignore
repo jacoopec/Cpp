@@ -1,0 +1,10 @@
+# Object files
+*.o
+
+# Executable files
+*.exe
+
+# The eigen directory
+eigen/
+
+README2

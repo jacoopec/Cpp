@@ -1,0 +1,1 @@
+std::shared_ptr è uno smart pointer che permette a più puntatori di condividere la proprietà dello stesso oggetto.

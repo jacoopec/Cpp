@@ -1,0 +1,6 @@
+C:/Users/39346/projects/C++/build/CMakeFiles/bo.dir
+C:/Users/39346/projects/C++/build/CMakeFiles/edit_cache.dir
+C:/Users/39346/projects/C++/build/CMakeFiles/rebuild_cache.dir
+C:/Users/39346/projects/C++/build/lib/CMakeFiles/lib.dir
+C:/Users/39346/projects/C++/build/lib/CMakeFiles/edit_cache.dir
+C:/Users/39346/projects/C++/build/lib/CMakeFiles/rebuild_cache.dir

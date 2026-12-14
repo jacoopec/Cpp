@@ -1,0 +1,12 @@
+[
+{
+  "directory": "C:/Users/39346/projects/C++/build",
+  "command": "C:/msys64/mingw64/bin/g++.exe   -g -o CMakeFiles/bo.dir/main.cpp.obj -c C:/Users/39346/projects/C++/cherno3/main.cpp",
+  "file": "C:/Users/39346/projects/C++/cherno3/main.cpp"
+},
+{
+  "directory": "C:/Users/39346/projects/C++/build/lib",
+  "command": "C:/msys64/mingw64/bin/g++.exe   -g -o CMakeFiles/lib.dir/lib.cpp.obj -c C:/Users/39346/projects/C++/cherno3/lib/lib.cpp",
+  "file": "C:/Users/39346/projects/C++/cherno3/lib/lib.cpp"
+}
+]

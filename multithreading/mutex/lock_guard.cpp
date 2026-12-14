@@ -1,28 +1,24 @@
-#include "./2/includes.h"
+#include <iostream>
+#include <thread>
+#include <mutex>
 
+int counter = 0;
+std::mutex mtx;
 
-std::condition_variable condvar;
-std::mutex m;
-bool signal = false;
+void increment() {
+    for (int i = 0; i < 1000; i++) {
+        std::lock_guard<std::mutex> guard(mtx);
 
-
-/ thread …
- {
-std::unique_lock<std::mutex> lock(m);
-condvar.wait(lock, []() { return signal; });
-signal = false;
-// while the thread is waiting the mutex is unlocked!
-std::cout << “this thread just woke up!” << endl;
- }
-
-
-// thread …
-{
-std::lock_guard<std::mutex> lock(m);
-signal = true;
+        counter++;
+    }
 }
-condvar.notify_one(); 
 
-int main(){
+int main() {
+    std::thread t1(increment);
+    std::thread t2(increment);
 
+    t1.join();
+    t2.join();
+
+    std::cout << counter; // 2000
 }

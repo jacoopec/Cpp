@@ -1,0 +1,64 @@
+Neural Network From Scratch
+This project is my attempt to build a neural network entirely from scratch in C++ to better understand how it works internally.
+I used Eigen library to deal with matrix multiplication more easily and effectively.
+
+🔧 Structure
+The code is modularized into the following components:
+WeightUtils – Initializes weights and biases
+FileUtilities – Loads training data from files
+NeuralNetwork – Main class handling forward pass, training, and prediction logic
+
+I started implementing the forward function, then I started implementing more features
+like the training part and reading input data from a file. future developments include
+many ways of initializing weights, forking this project to a CNN, add batch normalization and regulation techniques (L1, L2 and dropout) and the possibililty to use more activation functions.
+
+At the end, I tested it on Identity and on the XOR problem.
+
+Testing on Identity function
+Testing a neural network on the identity function (f(x) = x) is a simple but powerful sanity check. It ensures that:
+Forward and backward propagation work correctly
+Weights and biases are updating as expected
+Output shape matches the input
+Activations aren’t breaking the signal flow
+The model can learn a trivial mapping before tackling harder tasks
+If it can’t learn identity, it won’t learn anything more complex — start simple, debug confidently.
+
+Testing on XOR Problem
+The XOR problem is a classic benchmark for neural networks because it’s simple to define, yet non-linearly separable and it is impossible for a single-layer perceptron to solve.
+
+This is a perfect test of whether your network supports multiple layers, non-linear activation  functions and implements a backpropagation in the right way.
+
+If your network can solve XOR, it’s a strong sign that your implementation supports learning non-linear patterns — a core capability of deep learning models.
+XOR Problem & Neural Networks
+🧩 What Does "Linearly Separable" Mean?
+A dataset is linearly separable if a single straight line (in 2D) or a plane (in higher dimensions) can completely separate the data points into their respective classes.
+
+🔢 XOR Truth Table
+Input A	Input B	Output
+0	0	0
+0	1	1
+1	0	1
+1	1	0
+
+If you plot these points in 2D space, you'll notice there's no single straight line that can separate the output classes 0 and 1. This makes the XOR function non-linearly separable.
+
+🧠 Why a Single-Layer Network Fails
+A neural network with only one layer (input → output) can only learn linear functions. Since XOR is non-linear, it cannot be learned by a single-layer perceptron.
+
+🚀 Why Multi-Layer Networks Work
+To solve XOR, we need:
+    -At least one hidden layer
+    -A non-linear activation function (e.g., sigmoid, ReLU)
+
+This allows the network to:
+    -Transform the input space into a higher-dimensional space
+    -Linearly separate the transformed features
+
+This is the core idea behind multi-layer perceptrons (MLPs). The invention of MLPs and the development of backpropagation in the 1980s were pivotal because they allowed neural networks to learn from non-linear problems like XOR.
+
+🧠 What Hidden Neurons Learn
+One hidden neuron might activate only when inputs differ (detecting (0,1) or (1,0))
+
+Another might activate when both inputs are 1
+
+These internal transformations help the network map the XOR function correctly by bending the decision boundaries.

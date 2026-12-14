@@ -1,0 +1,44 @@
+XOR problem 
+What Does "Linearly Separable" Mean?
+A dataset is linearly separable if there exists a single straight line (in 2D), or a plane (in higher dimensions), that can separate the classes.
+
+XOR truth table
+
+Now plot the points:
+
+(0, 0) → class 0
+
+(0, 1) → class 1
+
+(1, 0) → class 1
+
+(1, 1) → class 0
+
+You'll find that you cannot draw a single straight line to separate the 0s from the 1s.
+
+🧠 This is what makes XOR non-linearly separable.
+
+
+A single-layer neural network (just input → output) can only learn linear functions.
+
+XOR requires at least one hidden layer with a non-linear activation (like ReLU or sigmoid) to be solved.
+
+This is exactly why the invention of multi-layer perceptrons (MLPs) with backpropagation in the 1980s 
+was so critical — it enabled solving problems like XOR.
+
+Why a Neural Network Can Solve It
+A neural network with a hidden layer can:
+
+Transform the inputs into a new feature space
+
+Linearly separate the transformed data
+
+This is where non-linearity (like ReLU or sigmoid) is key — it lets the network bend space.
+A linear classifier (like a perceptron without hidden layers) works by drawing a straight line (or hyperplane) to separate classes.
+
+The hidden layer learns to transform the input space so that the XOR classes become linearly separable.
+
+What the hidden neurons learn:
+One neuron might activate only when inputs differ (e.g., 0,1 or 1,0)
+
+Another neuron might detect when both inputs are 1

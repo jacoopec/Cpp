@@ -1,0 +1,5 @@
+C:/Users/39346/projects/C++/Qt/Simple/build/CMakeFiles/MyQtApp.dir
+C:/Users/39346/projects/C++/Qt/Simple/build/CMakeFiles/edit_cache.dir
+C:/Users/39346/projects/C++/Qt/Simple/build/CMakeFiles/rebuild_cache.dir
+C:/Users/39346/projects/C++/Qt/Simple/build/CMakeFiles/MyQtApp_autogen_timestamp_deps.dir
+C:/Users/39346/projects/C++/Qt/Simple/build/CMakeFiles/MyQtApp_autogen.dir

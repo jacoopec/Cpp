@@ -1,22 +1,15 @@
-#include "./2/includes.h"
+#include <list>
 
-std::mutex m;
+std::list<int> some_list;
+std::mutex some_mutex;
 
-struct Object{
-    int a;
-    int b;
-};
-std::vector<Object> v;
+void add_to_list(int new_value){
+    std::lock_guard<std::mutex> guard(some_mutex);
+    some_list.push_back(new_value);
+}
 
-void function(Object o) {
-    Object data;
-    try {
-        m.lock(); // <- exception could be thrown here
-        v.push_back(data); // <- exception could be thrown here
-        m.unlock();
-    }
-    catch(std::exception &e) {
-        m.unlock(); // It is not safe to call if not locked!
-        throw e;
-    }
+bool list_contains(int value_to_find){
+    std::lock_guard<std::mutex> guard(some_mutex);
+    return std::find(some_list.begin(),some_list.end(),value_to_find)
+    != some_list.end();
 }

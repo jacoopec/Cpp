@@ -1,0 +1,5 @@
+C:/Users/39346/projects/C++/Qt/Calcolatrice/build/CMakeFiles/SignalSlotExample.dir
+C:/Users/39346/projects/C++/Qt/Calcolatrice/build/CMakeFiles/edit_cache.dir
+C:/Users/39346/projects/C++/Qt/Calcolatrice/build/CMakeFiles/rebuild_cache.dir
+C:/Users/39346/projects/C++/Qt/Calcolatrice/build/CMakeFiles/SignalSlotExample_autogen_timestamp_deps.dir
+C:/Users/39346/projects/C++/Qt/Calcolatrice/build/CMakeFiles/SignalSlotExample_autogen.dir

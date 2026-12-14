@@ -1,0 +1,51 @@
+I tried to code a neural network from scratch, to understand how it works more in depth.
+I split the code in:
+-WeightUtils, initializes the biases and network's weights.
+-FileUtilities is used to load input data.
+-NeuralNetowrk contains the main class used to create the network.
+
+
+
+
+
+
+
+
+The XOR problem is a classic benchmark for neural networks because it’s simple to define, yet non-linearly separable and it is impossible for a single-layer perceptron to solve.
+
+This is a perfect test of whether your network supports multiple layers, non-linear activation  functions and implements a backpropagation in the right way.
+
+If your network can solve XOR, it’s a strong sign that your implementation supports learning non-linear patterns — a core capability of deep learning models.
+XOR Problem & Neural Networks
+🧩 What Does "Linearly Separable" Mean?
+A dataset is linearly separable if a single straight line (in 2D) or a plane (in higher dimensions) can completely separate the data points into their respective classes.
+
+🔢 XOR Truth Table
+Input A	Input B	Output
+0	0	0
+0	1	1
+1	0	1
+1	1	0
+
+If you plot these points in 2D space, you'll notice there's no single straight line that can separate the output classes 0 and 1. This makes the XOR function non-linearly separable.
+
+🧠 Why a Single-Layer Network Fails
+A neural network with only one layer (input → output) can only learn linear functions. Since XOR is non-linear, it cannot be learned by a single-layer perceptron.
+
+🚀 Why Multi-Layer Networks Work
+To solve XOR, we need:
+    -At least one hidden layer
+    -A non-linear activation function (e.g., sigmoid, ReLU)
+
+This allows the network to:
+    -Transform the input space into a higher-dimensional space
+    -Linearly separate the transformed features
+
+This is the core idea behind multi-layer perceptrons (MLPs). The invention of MLPs and the development of backpropagation in the 1980s were pivotal because they allowed neural networks to learn from non-linear problems like XOR.
+
+🧠 What Hidden Neurons Learn
+One hidden neuron might activate only when inputs differ (detecting (0,1) or (1,0))
+
+Another might activate when both inputs are 1
+
+These internal transformations help the network map the XOR function correctly by bending the decision boundaries.

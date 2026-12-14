@@ -1,0 +1,36 @@
+#  R & L values
+In C++ gli lvalue e gli rvalue sono categorie di valore (value categories) che descrivono le caratteristiche di un'espressione, in particolare la sua identità e la possibilità di riutilizzare o trasferire le sue risorse.
+Sono fondamentali per comprendere reference, move semantics, passaggio di parametri e perfect forwarding.
+
+## lvalue 
+Un lvalue è un'espressione che identifica un oggetto o una funzione. Nel caso di un oggetto, generalmente è possibile accedere alla stessa entità più volte e ottenerne l'indirizzo.
+Un lvalue non deve necessariamente essere modificabile, può essere const.
+
+## Rvalue
+Un rvalue è generalmente un valore temporaneo oppure un'espressione che identifica un oggetto le cui risorse possono essere riutilizzate.
+
+
+##  Lvalue reference (&)
+Una lvalue reference permette di creare un alias di un oggetto esistente.
+Una lvalue reference non const non può essere associata a un rvalue:
+int& ref = 42;  // Errore
+Una const lvalue reference, invece, può esserlo:
+const int& ref = 42;  // Valido
+Questo è particolarmente utile per passare oggetti a una funzione senza copiarli e senza modificarli.
+
+## Rvalue reference (&&)
+Introdotta con C++11, una rvalue reference permette di legarsi a un rvalue.
+Non può essere direttamente associata a un lvalue:
+int x = 10;
+
+int&& ref = x;  // Errore
+
+Possiamo però utilizzare std::move:
+int x = 10;
+int&& ref = std::move(x);  // Valido
+
+Una rvalue reference è essa stessa un lvalue
+
+![alt text](image.png)
+
+In sintesi, la distinzione tra lvalue e rvalue permette al C++ di gestire efficientemente gli oggetti, evitando copie inutili e consentendo il trasferimento delle risorse, come avviene anche nel caso di std::unique_ptr.

@@ -1,0 +1,11 @@
+Un mutex (Mutual Exclusion) è un meccanismo di sincronizzazione utilizzato nella programmazione concorrente per garantire che un solo thread alla volta possa accedere a una risorsa condivisa o eseguire una determinata sezione di codice, detta sezione critica.
+Serve principalmente a prevenire le data race.
+
+- lock() — acquisisce il mutex, attendendo se è già occupato.
+- unlock() — rilascia il mutex.
+- try_lock() — tenta di acquisire il mutex senza bloccarsi, restituendo un booleano.
+
+In C++ moderno è preferibile utilizzare std::lock_guard anziché chiamare manualmente lock() e unlock()
+Il costruttore di lock_guard acquisisce il mutex e il distruttore lo rilascia automaticamente all'uscita dallo scope, anche in caso di eccezioni.
+
+

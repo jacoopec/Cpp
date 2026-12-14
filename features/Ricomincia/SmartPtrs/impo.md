@@ -1,0 +1,1 @@
+gli smart pointers non servono semplicemente a sostituire tutti i puntatori tradizionali. Servono soprattutto a esprimere chi possiede una risorsa e a garantirne la corretta distruzione automatica.

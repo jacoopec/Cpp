@@ -1,0 +1,1 @@
+È importante capire che std::move non sposta direttamente un oggetto, ma converte l'espressione in un rvalue di tipo xvalue, consentendo al compilatore di selezionare un eventuale move constructor o move assignment operator.

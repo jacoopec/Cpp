@@ -1,0 +1,2 @@
+C:/msys64/mingw64/bin/ar.exe qc liblib.a CMakeFiles/lib.dir/lib.cpp.obj
+C:/msys64/mingw64/bin/ranlib.exe liblib.a

@@ -1,0 +1,30 @@
+# Perfect forwarding
+Quando una funzione template riceve un argomento e vuole inoltrarlo a un'altra funzione preservandone la categoria di valore, utilizza std::forward
+In questo contesto T&& è una forwarding reference perché T viene dedotto dal compilatore.
+
+Senza std::forward, l'espressione value verrebbe sempre trattata come lvalue.
+
+Il perfect forwarding permette a una funzione template di ricevere un argomento e inoltrarlo a un'altra funzione, preservandone la categoria di valore originale (lvalue o rvalue) e la qualificazione const.
+
+Chiamata	          Tipo dedotto T	Tipo di value	Forwarding
+wrapper(x)	                int&	        int&	      lvalue
+wrapper(42)	                int            	int&&	      rvalue
+wrapper(std::move(x))	    int            	int&&	      rvalue
+
+
+senza forward si avrebbe sempre lvalue.
+Questo perché value, essendo una variabile dotata di nome, è un'espressione lvalue, indipendentemente dal suo tipo.
+
+Un'applicazione concreta del perfect forwarding è la creazione di funzioni generiche per costruire oggetti, inoltrando gli argomenti al loro costruttore.
+
+
+## Differenza tra std::move e std::forward
+	        std::move	         std::forward
+Con lvalue	Converte in xvalue	  Preserva lvalue se dedotto come tale
+Con rvalue	Converte in xvalue	  Inoltra come rvalue
+Conversione	Incondizionata	      Condizionata dal tipo T
+Scopo	    Move semantics	      Perfect forwarding
+
+
+Il perfect forwarding è particolarmente utile quando si implementano funzioni generiche, factory, wrapper e container, perché permette di inoltrare gli argomenti senza imporre copie o spostamenti non necessari.
+

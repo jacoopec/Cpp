@@ -1,0 +1,24 @@
+La libreria <iostream> (Input/Output Stream) è una delle librerie fondamentali del C++. Fa parte della C++ Standard Library e permette di gestire l'input e l'output dei dati attraverso un sistema chiamato stream (flussi).
+
+Viene utilizzata soprattutto per leggere dati dalla tastiera, stampare informazioni sul terminale e gestire messaggi di errore.
+
+# Il concetto di Stream
+Uno stream è un'astrazione che rappresenta un flusso di dati tra un programma e una sorgente o destinazione.
+
+![alt text](image.png)
+
+
+Oggetto	     Funzione
+std::cin	Legge dati dallo standard input, normalmente la tastiera
+std::cout	Scrive dati sullo standard output, normalmente il terminale
+std::cerr	Scrive messaggi di errore sullo standard error
+std::clog	Scrive messaggi di log sullo standard error
+
+In sintesi: <iostream> non è semplicemente una libreria per stampare e leggere valori dal terminale. È l'interfaccia a un sistema di I/O basato su oggetti, buffer e operatori sovraccaricati.
+
+Un aspetto particolarmente interessante da approfondire è come std::cout comunica con il sistema operativo: il percorso va dall'operatore <<, attraverso lo stream e il relativo buffer, fino alle operazioni di scrittura gestite dal runtime e dal sistema operativo.
+
+# svuotare il buffer
+std::flush forza lo svuotamento del buffer.
+std::endl aggiunge anche una nuova riga (\n).
+

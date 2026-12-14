@@ -1,0 +1,7 @@
+{
+    "name": "Mario",
+    "age": 25,
+    "height": 1.78,
+    "active": true,
+    "skills": ["C++", "Python", "Qt"]
+}

@@ -1,0 +1,25 @@
+make.exe --dry-run --keep-going --print-directory
+make: Entering directory 'c:/Users/39346/projects/project'
+echo "****** progetto
+ 
+echo current target: main.o
+echo compiling... main 
+g++ -g -Wall -I./include -c main.cpp
+ 
+echo current target: functions.o
+ 
+echo compiling... functions 
+g++ -g -Wall -I./include -c functions.cpp
+ 
+echo current target: Entity.o
+echo compiling... Entity 
+g++ -g -Wall -I./include -c Entity.cpp
+echo progetto
+echo Linking...
+g++ -g -Wall -I./include main.o functions.o Entity.o -o progetto
+ 
+echo current target: clean
+del *.o
+./progetto
+make: Leaving directory 'c:/Users/39346/projects/project'
+ 
