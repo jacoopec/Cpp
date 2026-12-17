@@ -1,5 +1,5 @@
 CMakeFiles/MyQtApp.dir/main.cpp.obj: \
- C:\Users\39346\projects\C++\esperimenti\ClickCounter\main.cpp \
+ C:\Users\39346\projects\C++\Qt\ClickCounter\main.cpp \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/QApplication \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qapplication.h \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
@@ -394,7 +394,7 @@ CMakeFiles/MyQtApp.dir/main.cpp.obj: \
  C:/Qt/6.12.0/mingw_64/include/QtCore/qvarlengtharray.h \
  C:/Qt/6.12.0/mingw_64/include/QtCore/qalloc.h \
  C:/Qt/6.12.0/mingw_64/include/QtGui/qguiapplication_platform.h \
- C:\Users\39346\projects\C++\esperimenti\ClickCounter\mainwindow.h \
+ C:\Users\39346\projects\C++\Qt\ClickCounter\mainwindow.h \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/QMainWindow \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qmainwindow.h \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qwidget.h \
@@ -409,4 +409,26 @@ CMakeFiles/MyQtApp.dir/main.cpp.obj: \
  C:/Qt/6.12.0/mingw_64/include/QtGui/qfontinfo.h \
  C:/Qt/6.12.0/mingw_64/include/QtGui/qfontvariableaxis.h \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qsizepolicy.h \
- C:/Qt/6.12.0/mingw_64/include/QtWidgets/qtabwidget.h
+ C:/Qt/6.12.0/mingw_64/include/QtWidgets/qtabwidget.h \
+ C:\Users\39346\projects\C++\Qt\ClickCounter\ovrBtn.h \
+ C:/Qt/6.12.0/mingw_64/include/QtWidgets/QPushButton \
+ C:/Qt/6.12.0/mingw_64/include/QtWidgets/qpushbutton.h \
+ C:/Qt/6.12.0/mingw_64/include/QtWidgets/qabstractbutton.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/QEnterEvent \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qevent.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qiodevice.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qurl.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qeventpoint.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qvector2d.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qvectornd.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qpointingdevice.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qinputdevice.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qscreen.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/QList \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/QObject \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/QRect \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/QSize \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/QSizeF \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/QTransform \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qscreen_platform.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/QEvent

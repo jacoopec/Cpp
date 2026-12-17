@@ -7,7 +7,7 @@ struct X{
 class move_only{
     public:
         move_only();
-        move_only(move_only&&)
+        move_only(move_only&&);
         move_only(move_only const&) = delete;
         move_only& operator=(move_only&&);
         move_only& operator=(move_only const&) = delete;

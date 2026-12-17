@@ -1,4 +1,6 @@
-#include "includes.h"
+#include <iostream>
+#include <thread>
+
 
 //the problem here is that the new thread will probably still be running when oops exits,
 //you have implicetely decided not to wait for it by calling detach().
@@ -14,7 +16,7 @@ struct func{
     }
 };
 
-void f(){
+void oops(){
     int some_local_state=0;
     func my_func(some_local_state);
     std::thread t(my_func);

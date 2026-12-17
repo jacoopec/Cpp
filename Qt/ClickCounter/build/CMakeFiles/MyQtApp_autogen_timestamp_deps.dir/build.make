@@ -52,10 +52,10 @@ RM = "C:\Program Files\CMake\bin\cmake.exe" -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\39346\projects\C++\esperimenti\ClickCounter
+CMAKE_SOURCE_DIR = C:\Users\39346\projects\C++\Qt\ClickCounter
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\39346\projects\C++\esperimenti\ClickCounter\build
+CMAKE_BINARY_DIR = C:\Users\39346\projects\C++\Qt\ClickCounter\build
 
 # Utility rule file for MyQtApp_autogen_timestamp_deps.
 
@@ -80,6 +80,6 @@ CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/clean:
 .PHONY : CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/clean
 
 CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\39346\projects\C++\esperimenti\ClickCounter C:\Users\39346\projects\C++\esperimenti\ClickCounter C:\Users\39346\projects\C++\esperimenti\ClickCounter\build C:\Users\39346\projects\C++\esperimenti\ClickCounter\build C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles\MyQtApp_autogen_timestamp_deps.dir\DependInfo.cmake "--color=$(COLOR)" MyQtApp_autogen_timestamp_deps
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\39346\projects\C++\Qt\ClickCounter C:\Users\39346\projects\C++\Qt\ClickCounter C:\Users\39346\projects\C++\Qt\ClickCounter\build C:\Users\39346\projects\C++\Qt\ClickCounter\build C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles\MyQtApp_autogen_timestamp_deps.dir\DependInfo.cmake "--color=$(COLOR)" MyQtApp_autogen_timestamp_deps
 .PHONY : CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/depend
 

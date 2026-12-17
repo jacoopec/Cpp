@@ -1,17 +1,17 @@
 {
 	"AUTOGEN_COMMAND_LINE_LENGTH_MAX" : 32000,
-	"BUILD_DIR" : "C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/MyQtApp_autogen",
-	"CMAKE_BINARY_DIR" : "C:/Users/39346/projects/C++/esperimenti/ClickCounter/build",
-	"CMAKE_CURRENT_BINARY_DIR" : "C:/Users/39346/projects/C++/esperimenti/ClickCounter/build",
-	"CMAKE_CURRENT_SOURCE_DIR" : "C:/Users/39346/projects/C++/esperimenti/ClickCounter",
+	"BUILD_DIR" : "C:/Users/39346/projects/C++/Qt/ClickCounter/build/MyQtApp_autogen",
+	"CMAKE_BINARY_DIR" : "C:/Users/39346/projects/C++/Qt/ClickCounter/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "C:/Users/39346/projects/C++/Qt/ClickCounter/build",
+	"CMAKE_CURRENT_SOURCE_DIR" : "C:/Users/39346/projects/C++/Qt/ClickCounter",
 	"CMAKE_EXECUTABLE" : "C:/Program Files/CMake/bin/cmake.exe",
 	"CMAKE_LIST_FILES" : 
 	[
-		"C:/Users/39346/projects/C++/esperimenti/ClickCounter/CMakeLists.txt",
-		"C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/CMakeFiles/4.5.1/CMakeSystem.cmake",
+		"C:/Users/39346/projects/C++/Qt/ClickCounter/CMakeLists.txt",
+		"C:/Users/39346/projects/C++/Qt/ClickCounter/build/CMakeFiles/4.5.1/CMakeSystem.cmake",
 		"C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeSystemSpecificInitialize.cmake",
 		"C:/Program Files/CMake/share/cmake-4.5/Modules/Platform/Windows-Initialize.cmake",
-		"C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/CMakeFiles/4.5.1/CMakeCXXCompiler.cmake",
+		"C:/Users/39346/projects/C++/Qt/ClickCounter/build/CMakeFiles/4.5.1/CMakeCXXCompiler.cmake",
 		"C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeSystemSpecificInformation.cmake",
 		"C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeGenericSystem.cmake",
 		"C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeInitializeConfigs.cmake",
@@ -24,7 +24,7 @@
 		"C:/Program Files/CMake/share/cmake-4.5/Modules/Compiler/CMakeCommonCompilerMacros.cmake",
 		"C:/Program Files/CMake/share/cmake-4.5/Modules/Platform/Windows-GNU-CXX.cmake",
 		"C:/Program Files/CMake/share/cmake-4.5/Modules/Platform/Windows-GNU.cmake",
-		"C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/CMakeFiles/4.5.1/CMakeRCCompiler.cmake",
+		"C:/Users/39346/projects/C++/Qt/ClickCounter/build/CMakeFiles/4.5.1/CMakeRCCompiler.cmake",
 		"C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeRCInformation.cmake",
 		"C:/Program Files/CMake/share/cmake-4.5/Modules/Platform/Windows-windres.cmake",
 		"C:/Program Files/CMake/share/cmake-4.5/Modules/Platform/Windows-GNU-CXX-ABI.cmake",
@@ -284,23 +284,29 @@
 		"C:/Program Files/CMake/share/cmake-4.5/Modules/GNUInstallDirs.cmake",
 		"C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/windows/app.exe.manifest.in"
 	],
-	"CMAKE_SOURCE_DIR" : "C:/Users/39346/projects/C++/esperimenti/ClickCounter",
+	"CMAKE_SOURCE_DIR" : "C:/Users/39346/projects/C++/Qt/ClickCounter",
 	"CROSS_CONFIG" : false,
 	"CXX_MODULE_UNITS" : [],
-	"DEP_FILE" : "C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/MyQtApp_autogen/deps",
+	"DEP_FILE" : "C:/Users/39346/projects/C++/Qt/ClickCounter/build/MyQtApp_autogen/deps",
 	"DEP_FILE_RULE_NAME" : "MyQtApp_autogen/timestamp",
 	"HEADERS" : 
 	[
 		[
-			"C:/Users/39346/projects/C++/esperimenti/ClickCounter/mainwindow.h",
+			"C:/Users/39346/projects/C++/Qt/ClickCounter/mainwindow.h",
 			"MU",
 			"EWIEGA46WW/moc_mainwindow.cpp",
+			null
+		],
+		[
+			"C:/Users/39346/projects/C++/Qt/ClickCounter/ovrBtn.h",
+			"MU",
+			"EWIEGA46WW/moc_ovrBtn.cpp",
 			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
-	"INCLUDE_DIR" : "C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/MyQtApp_autogen/include",
-	"MOC_COMPILATION_FILE" : "C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/MyQtApp_autogen/mocs_compilation.cpp",
+	"INCLUDE_DIR" : "C:/Users/39346/projects/C++/Qt/ClickCounter/build/MyQtApp_autogen/include",
+	"MOC_COMPILATION_FILE" : "C:/Users/39346/projects/C++/Qt/ClickCounter/build/MyQtApp_autogen/mocs_compilation.cpp",
 	"MOC_DEFINITIONS" : 
 	[
 		"MINGW_HAS_SECURE_API=1",
@@ -349,36 +355,33 @@
 	"MOC_PATH_PREFIX" : false,
 	"MOC_PREDEFS_CMD" : 
 	[
-		"C:/msys64/mingw64/bin/g++.exe",
+		"C:/msys64/mingw64/bin/c++.exe",
 		"-std=gnu++17",
 		"-w",
 		"-dM",
 		"-E",
 		"C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp"
 	],
-	"MOC_PREDEFS_FILE" : "C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/MyQtApp_autogen/moc_predefs.h",
+	"MOC_PREDEFS_FILE" : "C:/Users/39346/projects/C++/Qt/ClickCounter/build/MyQtApp_autogen/moc_predefs.h",
 	"MOC_RELAXED_MODE" : false,
 	"MOC_SKIP" : [],
 	"MULTI_CONFIG" : false,
 	"PARALLEL" : 4,
-	"PARSE_CACHE_FILE" : "C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/CMakeFiles/MyQtApp_autogen.dir/ParseCache.txt",
+	"PARSE_CACHE_FILE" : "C:/Users/39346/projects/C++/Qt/ClickCounter/build/CMakeFiles/MyQtApp_autogen.dir/ParseCache.txt",
 	"QT_MOC_EXECUTABLE" : "C:/Qt/6.12.0/mingw_64/bin/moc.exe",
 	"QT_UIC_EXECUTABLE" : "C:/Qt/6.12.0/mingw_64/bin/uic.exe",
 	"QT_VERSION_MAJOR" : 6,
 	"QT_VERSION_MINOR" : 12,
-	"SETTINGS_FILE" : "C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/CMakeFiles/MyQtApp_autogen.dir/AutogenUsed.txt",
+	"SETTINGS_FILE" : "C:/Users/39346/projects/C++/Qt/ClickCounter/build/CMakeFiles/MyQtApp_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
+		[ "C:/Users/39346/projects/C++/Qt/ClickCounter/main.cpp", "MU", null ],
 		[
-			"C:/Users/39346/projects/C++/esperimenti/ClickCounter/main.cpp",
+			"C:/Users/39346/projects/C++/Qt/ClickCounter/mainwindow.cpp",
 			"MU",
 			null
 		],
-		[
-			"C:/Users/39346/projects/C++/esperimenti/ClickCounter/mainwindow.cpp",
-			"MU",
-			null
-		]
+		[ "C:/Users/39346/projects/C++/Qt/ClickCounter/ovrBtn.cpp", "MU", null ]
 	],
 	"UIC_OPTIONS" : [],
 	"UIC_SEARCH_PATHS" : [],

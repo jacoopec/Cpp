@@ -1,6 +1,10 @@
 #include <atomic>
 #include <thread>
+#include <thread>
+#include <thread>
 #include <assert.h>
+#include <iostream>
+
 
 std::atomic<bool> x,y;
 std::atomic<int> z;
@@ -33,9 +37,14 @@ int main(){
     std::thread b(write_y);
     std::thread c(read_x_then_y);
     std::thread d(read_y_then_x);
+    std::thread e(read_y_then_x);
+    std::thread f(read_y_then_x);
     a.join();
     b.join();
     c.join();
     d.join();
+    e.join();
+    f.join();
+    std::cout << z.load() << std::endl;
     assert(z.load()!=0);
 }

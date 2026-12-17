@@ -1,4 +1,6 @@
 #include <list>
+#include <mutex>
+#include <algorithm>
 
 std::list<int> some_list;
 std::mutex some_mutex;

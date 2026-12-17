@@ -11,6 +11,8 @@ qt_add_executable(MyQtApp
     main.cpp
     mainwindow.h
     mainwindow.cpp
+    ovrBtn.h
+    ovrBtn.cpp
 )
 
 target_link_libraries(MyQtApp PRIVATE Qt6::Widgets)

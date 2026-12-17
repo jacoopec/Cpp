@@ -1,5 +1,5 @@
-C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/CMakeFiles/MyQtApp.dir
-C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/CMakeFiles/edit_cache.dir
-C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/CMakeFiles/rebuild_cache.dir
-C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/CMakeFiles/MyQtApp_autogen_timestamp_deps.dir
-C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/CMakeFiles/MyQtApp_autogen.dir
+C:/Users/39346/projects/C++/Qt/ClickCounter/build/CMakeFiles/MyQtApp.dir
+C:/Users/39346/projects/C++/Qt/ClickCounter/build/CMakeFiles/edit_cache.dir
+C:/Users/39346/projects/C++/Qt/ClickCounter/build/CMakeFiles/rebuild_cache.dir
+C:/Users/39346/projects/C++/Qt/ClickCounter/build/CMakeFiles/MyQtApp_autogen_timestamp_deps.dir
+C:/Users/39346/projects/C++/Qt/ClickCounter/build/CMakeFiles/MyQtApp_autogen.dir

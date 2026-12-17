@@ -1,5 +1,5 @@
 #include "mainwindow.h"
-
+#include "ovrBtn.h"
 #include <QLabel>
 #include <QPushButton>
 #include <QVBoxLayout>
@@ -46,18 +46,53 @@ MainWindow::MainWindow(QWidget *parent) : QMainWindow(parent) {
     button2_->setStyleSheet("background-color: lightcoral; font-size: 16px; padding: 10px;");
     button2_->setCursor(Qt::PointingHandCursor);
     button2_->setToolTip("Clicca per decrementare il conteggio");
+    circleWidget_ = new CircleWidget();
 
+    HoverButton *ovrBtn = new HoverButton("Start");
+
+    
     vlayout->addWidget(label2_);
     vlayout->addWidget(label_);
     vlayout->addWidget(button_);
     vlayout->addWidget(button2_);
-
+    vlayout->addWidget(ovrBtn);
+    vlayout->addWidget(circleWidget_);
     hlayout->addLayout(vlayout);
-
+    
     setCentralWidget(central);
-
+    
     setWindowTitle("Il mio primo progetto Qt");
     resize(360, 180);
+    
+    QObject::connect(ovrBtn, &HoverButton::hovered,
+                    ovrBtn, [ovrBtn](bool inside) {
+
+        if (inside)
+            ovrBtn->setStyleSheet("background-color: red;");
+            label2_->setText(QString("Ovver Button Hovered!"));
+        else
+            ovrBtn->setStyleSheet("background-color: blue;");
+    });
+
+    QObject::connect(ovrBtn, &SpecialButton::entered,
+                    ovrBtn, [ovrBtn](bool inside) {
+            label2_->setText(QString("Ovver Button entered  !"));
+    });
+
+    QObject::connect(ovrBtn, &SpecialButton::left,
+                    ovrBtn, [ovrBtn](bool inside) {
+            label2_->setText(QString("Ovver Button left  !"));
+    });
+
+    QObject::connect(ovrBtn, &SpecialButton::doubleClicked,
+                    ovrBtn, [ovrBtn](bool inside) {
+            label2_->setText(QString("Ovver Button double clicked  !"));
+    });
+
+    QObject::connect(ovrBtn, &SpecialButton::pressed,
+                    ovrBtn, [ovrBtn](bool inside) {
+            label2_->setText(QString("Ovver Button pressed  !"));
+    });
 
     connect(button_, &QPushButton::clicked, this, [this]() {
         ++count_;

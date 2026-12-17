@@ -52,10 +52,10 @@ RM = "C:\Program Files\CMake\bin\cmake.exe" -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\39346\projects\C++\esperimenti\ClickCounter
+CMAKE_SOURCE_DIR = C:\Users\39346\projects\C++\Qt\ClickCounter
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\39346\projects\C++\esperimenti\ClickCounter\build
+CMAKE_BINARY_DIR = C:\Users\39346\projects\C++\Qt\ClickCounter\build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/MyQtApp.dir/depend.make
@@ -75,52 +75,68 @@ CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.obj: CMakeFiles/MyQt
 CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.obj: CMakeFiles/MyQtApp.dir/includes_CXX.rsp
 CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.obj: MyQtApp_autogen/mocs_compilation.cpp
 CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.obj: CMakeFiles/MyQtApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.obj"
-	C:\msys64\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.obj -MF CMakeFiles\MyQtApp.dir\MyQtApp_autogen\mocs_compilation.cpp.obj.d -o CMakeFiles\MyQtApp.dir\MyQtApp_autogen\mocs_compilation.cpp.obj -c C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\MyQtApp_autogen\mocs_compilation.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.obj"
+	C:\msys64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.obj -MF CMakeFiles\MyQtApp.dir\MyQtApp_autogen\mocs_compilation.cpp.obj.d -o CMakeFiles\MyQtApp.dir\MyQtApp_autogen\mocs_compilation.cpp.obj -c C:\Users\39346\projects\C++\Qt\ClickCounter\build\MyQtApp_autogen\mocs_compilation.cpp
 
 CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.i"
-	C:\msys64\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\MyQtApp_autogen\mocs_compilation.cpp > CMakeFiles\MyQtApp.dir\MyQtApp_autogen\mocs_compilation.cpp.i
+	C:\msys64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\39346\projects\C++\Qt\ClickCounter\build\MyQtApp_autogen\mocs_compilation.cpp > CMakeFiles\MyQtApp.dir\MyQtApp_autogen\mocs_compilation.cpp.i
 
 CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.s"
-	C:\msys64\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\MyQtApp_autogen\mocs_compilation.cpp -o CMakeFiles\MyQtApp.dir\MyQtApp_autogen\mocs_compilation.cpp.s
+	C:\msys64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\39346\projects\C++\Qt\ClickCounter\build\MyQtApp_autogen\mocs_compilation.cpp -o CMakeFiles\MyQtApp.dir\MyQtApp_autogen\mocs_compilation.cpp.s
 
 CMakeFiles/MyQtApp.dir/main.cpp.obj: CMakeFiles/MyQtApp.dir/flags.make
 CMakeFiles/MyQtApp.dir/main.cpp.obj: CMakeFiles/MyQtApp.dir/includes_CXX.rsp
-CMakeFiles/MyQtApp.dir/main.cpp.obj: C:/Users/39346/projects/C++/esperimenti/ClickCounter/main.cpp
+CMakeFiles/MyQtApp.dir/main.cpp.obj: C:/Users/39346/projects/C++/Qt/ClickCounter/main.cpp
 CMakeFiles/MyQtApp.dir/main.cpp.obj: CMakeFiles/MyQtApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/MyQtApp.dir/main.cpp.obj"
-	C:\msys64\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyQtApp.dir/main.cpp.obj -MF CMakeFiles\MyQtApp.dir\main.cpp.obj.d -o CMakeFiles\MyQtApp.dir\main.cpp.obj -c C:\Users\39346\projects\C++\esperimenti\ClickCounter\main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/MyQtApp.dir/main.cpp.obj"
+	C:\msys64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyQtApp.dir/main.cpp.obj -MF CMakeFiles\MyQtApp.dir\main.cpp.obj.d -o CMakeFiles\MyQtApp.dir\main.cpp.obj -c C:\Users\39346\projects\C++\Qt\ClickCounter\main.cpp
 
 CMakeFiles/MyQtApp.dir/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MyQtApp.dir/main.cpp.i"
-	C:\msys64\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\39346\projects\C++\esperimenti\ClickCounter\main.cpp > CMakeFiles\MyQtApp.dir\main.cpp.i
+	C:\msys64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\39346\projects\C++\Qt\ClickCounter\main.cpp > CMakeFiles\MyQtApp.dir\main.cpp.i
 
 CMakeFiles/MyQtApp.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MyQtApp.dir/main.cpp.s"
-	C:\msys64\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\39346\projects\C++\esperimenti\ClickCounter\main.cpp -o CMakeFiles\MyQtApp.dir\main.cpp.s
+	C:\msys64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\39346\projects\C++\Qt\ClickCounter\main.cpp -o CMakeFiles\MyQtApp.dir\main.cpp.s
 
 CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj: CMakeFiles/MyQtApp.dir/flags.make
 CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj: CMakeFiles/MyQtApp.dir/includes_CXX.rsp
-CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj: C:/Users/39346/projects/C++/esperimenti/ClickCounter/mainwindow.cpp
+CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj: C:/Users/39346/projects/C++/Qt/ClickCounter/mainwindow.cpp
 CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj: CMakeFiles/MyQtApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj"
-	C:\msys64\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj -MF CMakeFiles\MyQtApp.dir\mainwindow.cpp.obj.d -o CMakeFiles\MyQtApp.dir\mainwindow.cpp.obj -c C:\Users\39346\projects\C++\esperimenti\ClickCounter\mainwindow.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj"
+	C:\msys64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj -MF CMakeFiles\MyQtApp.dir\mainwindow.cpp.obj.d -o CMakeFiles\MyQtApp.dir\mainwindow.cpp.obj -c C:\Users\39346\projects\C++\Qt\ClickCounter\mainwindow.cpp
 
 CMakeFiles/MyQtApp.dir/mainwindow.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MyQtApp.dir/mainwindow.cpp.i"
-	C:\msys64\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\39346\projects\C++\esperimenti\ClickCounter\mainwindow.cpp > CMakeFiles\MyQtApp.dir\mainwindow.cpp.i
+	C:\msys64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\39346\projects\C++\Qt\ClickCounter\mainwindow.cpp > CMakeFiles\MyQtApp.dir\mainwindow.cpp.i
 
 CMakeFiles/MyQtApp.dir/mainwindow.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MyQtApp.dir/mainwindow.cpp.s"
-	C:\msys64\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\39346\projects\C++\esperimenti\ClickCounter\mainwindow.cpp -o CMakeFiles\MyQtApp.dir\mainwindow.cpp.s
+	C:\msys64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\39346\projects\C++\Qt\ClickCounter\mainwindow.cpp -o CMakeFiles\MyQtApp.dir\mainwindow.cpp.s
+
+CMakeFiles/MyQtApp.dir/ovrBtn.cpp.obj: CMakeFiles/MyQtApp.dir/flags.make
+CMakeFiles/MyQtApp.dir/ovrBtn.cpp.obj: CMakeFiles/MyQtApp.dir/includes_CXX.rsp
+CMakeFiles/MyQtApp.dir/ovrBtn.cpp.obj: C:/Users/39346/projects/C++/Qt/ClickCounter/ovrBtn.cpp
+CMakeFiles/MyQtApp.dir/ovrBtn.cpp.obj: CMakeFiles/MyQtApp.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/MyQtApp.dir/ovrBtn.cpp.obj"
+	C:\msys64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MyQtApp.dir/ovrBtn.cpp.obj -MF CMakeFiles\MyQtApp.dir\ovrBtn.cpp.obj.d -o CMakeFiles\MyQtApp.dir\ovrBtn.cpp.obj -c C:\Users\39346\projects\C++\Qt\ClickCounter\ovrBtn.cpp
+
+CMakeFiles/MyQtApp.dir/ovrBtn.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MyQtApp.dir/ovrBtn.cpp.i"
+	C:\msys64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\39346\projects\C++\Qt\ClickCounter\ovrBtn.cpp > CMakeFiles\MyQtApp.dir\ovrBtn.cpp.i
+
+CMakeFiles/MyQtApp.dir/ovrBtn.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MyQtApp.dir/ovrBtn.cpp.s"
+	C:\msys64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\39346\projects\C++\Qt\ClickCounter\ovrBtn.cpp -o CMakeFiles\MyQtApp.dir\ovrBtn.cpp.s
 
 # Object files for target MyQtApp
 MyQtApp_OBJECTS = \
 "CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.obj" \
 "CMakeFiles/MyQtApp.dir/main.cpp.obj" \
-"CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj"
+"CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj" \
+"CMakeFiles/MyQtApp.dir/ovrBtn.cpp.obj"
 
 # External object files for target MyQtApp
 MyQtApp_EXTERNAL_OBJECTS =
@@ -128,6 +144,7 @@ MyQtApp_EXTERNAL_OBJECTS =
 MyQtApp.exe: CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.obj
 MyQtApp.exe: CMakeFiles/MyQtApp.dir/main.cpp.obj
 MyQtApp.exe: CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj
+MyQtApp.exe: CMakeFiles/MyQtApp.dir/ovrBtn.cpp.obj
 MyQtApp.exe: CMakeFiles/MyQtApp.dir/build.make
 MyQtApp.exe: C:/Qt/6.12.0/mingw_64/lib/libQt6Widgets.a
 MyQtApp.exe: C:/Qt/6.12.0/mingw_64/lib/libQt6Gui.a
@@ -136,7 +153,7 @@ MyQtApp.exe: MyQtApp.exe.manifest
 MyQtApp.exe: CMakeFiles/MyQtApp.dir/linkLibs.rsp
 MyQtApp.exe: CMakeFiles/MyQtApp.dir/objects1.rsp
 MyQtApp.exe: CMakeFiles/MyQtApp.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable MyQtApp.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable MyQtApp.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\MyQtApp.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -148,6 +165,6 @@ CMakeFiles/MyQtApp.dir/clean:
 .PHONY : CMakeFiles/MyQtApp.dir/clean
 
 CMakeFiles/MyQtApp.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\39346\projects\C++\esperimenti\ClickCounter C:\Users\39346\projects\C++\esperimenti\ClickCounter C:\Users\39346\projects\C++\esperimenti\ClickCounter\build C:\Users\39346\projects\C++\esperimenti\ClickCounter\build C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles\MyQtApp.dir\DependInfo.cmake "--color=$(COLOR)" MyQtApp
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\39346\projects\C++\Qt\ClickCounter C:\Users\39346\projects\C++\Qt\ClickCounter C:\Users\39346\projects\C++\Qt\ClickCounter\build C:\Users\39346\projects\C++\Qt\ClickCounter\build C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles\MyQtApp.dir\DependInfo.cmake "--color=$(COLOR)" MyQtApp
 .PHONY : CMakeFiles/MyQtApp.dir/depend
 

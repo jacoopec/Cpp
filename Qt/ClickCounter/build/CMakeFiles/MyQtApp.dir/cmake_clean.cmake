@@ -8,6 +8,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/MyQtApp.dir/main.cpp.obj.d"
   "CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj"
   "CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj.d"
+  "CMakeFiles/MyQtApp.dir/ovrBtn.cpp.obj"
+  "CMakeFiles/MyQtApp.dir/ovrBtn.cpp.obj.d"
   "MyQtApp.exe"
   "MyQtApp.exe.manifest"
   "MyQtApp.pdb"

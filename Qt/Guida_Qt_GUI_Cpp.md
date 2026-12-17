@@ -13,6 +13,22 @@
 
 Questa guida usa **Qt Widgets** per capire con chiarezza la struttura di un programma C++.
 
+|Modulo |	Utilizzo |
+|-|-|
+|QtCore |	Stringhe, file, timer, thread, eventi|
+|QtGui |	Immagini, font e rendering|
+|QtWidgets |	Finestre, pulsanti, menu, layout|
+|QtNetwork |	HTTP, TCP e UDP|
+|QtSql |	Database SQL|
+|QtMultimedia |	Audio, video e videocamere|
+|QtSerialPort |	Comunicazione seriale|
+|QtSerialBus |	CAN bus e Modbus|
+|QtQuick  / QML|	Interfacce dinamiche e animate|
+|QtTest |	Test automatici|
+
+
+
+
 ## 2. Architettura di una GUI Qt
 
 Una normale applicazione grafica contiene:
@@ -239,7 +255,7 @@ Un semplice collegamento a `Qt6Widgets.dll` non basta necessariamente: Qt Widget
 
 ### Parent–child e durata degli oggetti
 
-Molti oggetti Qt derivano da `QObject` e possono avere un **parent**. Quando il parent viene distrutto, Qt distrugge anche i figli ancora posseduti. Nell'esempio, `label` e `button` sono creati con `this` come parent; non serve chiamare manualmente `delete` per ciascuno.
+Molti oggetti Qt derivano da `QObject` e possono avere un **parent**. Quando il parent viene distrutto, Qt distrugge anche i figli ancora posseduti. Nell'esempio, `label` e `button` sono creati con `this` come parent; non serve chiamare manualmente `delete` per ciascuno. 
 
 Questa gestione di ownership **si affianca ai principi RAII** del C++: gli oggetti sullo stack (`QApplication app`, `MainWindow window`) vengono distrutti automaticamente alla fine dello scope, mentre gli oggetti `QObject` figli vengono puliti dal parent. Non bisogna assegnare ownership incompatibili o cancellare due volte lo stesso oggetto.
 

@@ -15,7 +15,10 @@ class IntArray
     private:
         int m_data[3]{}; // assume array is length 3 for simplicity
     public:
-        IntArray() {}
+        IntArray(int id = 0) {
+            if (id < 0)
+                throw std::invalid_argument("Invalid camera ID");
+        }
 
         int getLength() const { return 3; }
 

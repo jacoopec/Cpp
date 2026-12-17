@@ -223,7 +223,7 @@ set(CMAKE_MAKEFILE_DEPENDS
   "C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake"
   "C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargetsPrecheck.cmake"
   "C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake"
-  "C:/Users/39346/projects/C++/esperimenti/ClickCounter/CMakeLists.txt"
+  "C:/Users/39346/projects/C++/Qt/ClickCounter/CMakeLists.txt"
   "CMakeFiles/4.5.1/CMakeCXXCompiler.cmake"
   "CMakeFiles/4.5.1/CMakeRCCompiler.cmake"
   "CMakeFiles/4.5.1/CMakeSystem.cmake"

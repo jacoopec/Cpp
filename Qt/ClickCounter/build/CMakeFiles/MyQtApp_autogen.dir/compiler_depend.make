@@ -42,6 +42,12 @@ MyQtApp_autogen/timestamp: C:/Program\ Files/CMake/bin/cmake.exe \
   C:/Program\ Files/CMake/share/cmake-4.5/Modules/Platform/Windows-windres.cmake \
   C:/Program\ Files/CMake/share/cmake-4.5/Modules/Platform/Windows.cmake \
   C:/Program\ Files/CMake/share/cmake-4.5/Modules/Platform/WindowsPaths.cmake \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/QEvent \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/QList \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/QObject \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/QRect \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/QSize \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/QSizeF \
   C:/Qt/6.12.0/mingw_64/include/QtCore/q17memory.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/q20bit.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/q20functional.h \
@@ -51,6 +57,7 @@ MyQtApp_autogen/timestamp: C:/Program\ Files/CMake/bin/cmake.exe \
   C:/Qt/6.12.0/mingw_64/include/QtCore/q20utility.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/q23type_traits.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/q23utility.h \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/qabstracteventdispatcher.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qalgorithms.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qalloc.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qanystringview.h \
@@ -61,6 +68,7 @@ MyQtApp_autogen/timestamp: C:/Program\ Files/CMake/bin/cmake.exe \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qatomic.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qatomic_cxx11.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qbasicatomic.h \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/qbasictimer.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qbindingstorage.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qbitarray.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qbytearray.h \
@@ -79,10 +87,15 @@ MyQtApp_autogen/timestamp: C:/Program\ Files/CMake/bin/cmake.exe \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qcontainerinfo.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qcontainertools_impl.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qcontiguouscache.h \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/qcoreapplication.h \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/qcoreapplication_platform.h \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/qcoreevent.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qdarwinhelpers.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qdatastream.h \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/qdeadlinetimer.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qdebug.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qendian.h \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/qeventloop.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qexceptionhandling.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qflags.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qfloat16.h \
@@ -94,12 +107,14 @@ MyQtApp_autogen/timestamp: C:/Program\ Files/CMake/bin/cmake.exe \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qglobalstatic.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qhash.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qhashfunctions.h \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/qiodevice.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qiodevicebase.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qiterable.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qiterator.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qlatin1stringview.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qline.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qlist.h \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/qlocale.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qlogging.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qmalloc.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qmap.h \
@@ -109,6 +124,7 @@ MyQtApp_autogen/timestamp: C:/Program\ Files/CMake/bin/cmake.exe \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qmetatype.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qminmax.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qnamespace.h \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/qnativeinterface.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qnumeric.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qobject.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qobject_impl.h \
@@ -165,40 +181,57 @@ MyQtApp_autogen/timestamp: C:/Program\ Files/CMake/bin/cmake.exe \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qtversionchecks.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qtypeinfo.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qtypes.h \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/qurl.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qutf8stringview.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qvariant.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qvarlengtharray.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qversiontagging.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qxptype_traits.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qyieldcpu.h \
+  C:/Qt/6.12.0/mingw_64/include/QtGui/QEnterEvent \
+  C:/Qt/6.12.0/mingw_64/include/QtGui/QTransform \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qaction.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qbitmap.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qbrush.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qcolor.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qcursor.h \
+  C:/Qt/6.12.0/mingw_64/include/QtGui/qevent.h \
+  C:/Qt/6.12.0/mingw_64/include/QtGui/qeventpoint.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qfont.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qfontinfo.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qfontmetrics.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qfontvariableaxis.h \
+  C:/Qt/6.12.0/mingw_64/include/QtGui/qguiapplication.h \
+  C:/Qt/6.12.0/mingw_64/include/QtGui/qguiapplication_platform.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qicon.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qimage.h \
+  C:/Qt/6.12.0/mingw_64/include/QtGui/qinputdevice.h \
+  C:/Qt/6.12.0/mingw_64/include/QtGui/qinputmethod.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qkeysequence.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qpaintdevice.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qpalette.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qpixelformat.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qpixmap.h \
+  C:/Qt/6.12.0/mingw_64/include/QtGui/qpointingdevice.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qpolygon.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qregion.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qrgb.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qrgba64.h \
+  C:/Qt/6.12.0/mingw_64/include/QtGui/qscreen.h \
+  C:/Qt/6.12.0/mingw_64/include/QtGui/qscreen_platform.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qtgui-config.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qtguiexports.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qtguiglobal.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qtransform.h \
+  C:/Qt/6.12.0/mingw_64/include/QtGui/qvector2d.h \
+  C:/Qt/6.12.0/mingw_64/include/QtGui/qvectornd.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qwindowdefs.h \
   C:/Qt/6.12.0/mingw_64/include/QtGui/qwindowdefs_win.h \
   C:/Qt/6.12.0/mingw_64/include/QtWidgets/QMainWindow \
+  C:/Qt/6.12.0/mingw_64/include/QtWidgets/QPushButton \
+  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qabstractbutton.h \
   C:/Qt/6.12.0/mingw_64/include/QtWidgets/qmainwindow.h \
+  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qpushbutton.h \
   C:/Qt/6.12.0/mingw_64/include/QtWidgets/qsizepolicy.h \
   C:/Qt/6.12.0/mingw_64/include/QtWidgets/qtabwidget.h \
   C:/Qt/6.12.0/mingw_64/include/QtWidgets/qtwidgets-config.h \
@@ -381,14 +414,16 @@ MyQtApp_autogen/timestamp: C:/Program\ Files/CMake/bin/cmake.exe \
   C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake \
   C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargetsPrecheck.cmake \
   C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake \
-  C:/Users/39346/projects/C++/esperimenti/ClickCounter/CMakeLists.txt \
+  C:/Users/39346/projects/C++/Qt/ClickCounter/CMakeLists.txt \
   CMakeFiles/4.5.1/CMakeCXXCompiler.cmake \
   CMakeFiles/4.5.1/CMakeRCCompiler.cmake \
   CMakeFiles/4.5.1/CMakeSystem.cmake \
   MyQtApp_autogen/moc_predefs.h \
-  C:/Users/39346/projects/C++/esperimenti/ClickCounter/main.cpp \
-  C:/Users/39346/projects/C++/esperimenti/ClickCounter/mainwindow.cpp \
-  C:/Users/39346/projects/C++/esperimenti/ClickCounter/mainwindow.h \
+  C:/Users/39346/projects/C++/Qt/ClickCounter/main.cpp \
+  C:/Users/39346/projects/C++/Qt/ClickCounter/mainwindow.cpp \
+  C:/Users/39346/projects/C++/Qt/ClickCounter/mainwindow.h \
+  C:/Users/39346/projects/C++/Qt/ClickCounter/ovrBtn.cpp \
+  C:/Users/39346/projects/C++/Qt/ClickCounter/ovrBtn.h \
   C:/msys64/mingw64/include/_mingw.h \
   C:/msys64/mingw64/include/_mingw_locale.h \
   C:/msys64/mingw64/include/_mingw_mac.h \
@@ -653,6 +688,8 @@ C:/Program\ Files/CMake/share/cmake-4.5/Modules/CMakeInitializeConfigs.cmake:
 
 C:/msys64/mingw64/include/c++/16.2.0/backward/auto_ptr.h:
 
+C:/Qt/6.12.0/mingw_64/include/QtGui/qinputdevice.h:
+
 C:/Program\ Files/CMake/share/cmake-4.5/Modules/Platform/Windows-windres.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicSbomSystemDepHelpers.cmake:
@@ -671,20 +708,6 @@ C:/Program\ Files/CMake/share/cmake-4.5/Modules/CMakeCheckCompilerFlagCommonPatt
 
 C:/Program\ Files/CMake/share/cmake-4.5/Modules/CMakeFindDependencyMacro.cmake:
 
-C:/Qt/6.12.0/mingw_64/include/QtCore/qbytearrayalgorithms.h:
-
-C:/Program\ Files/CMake/share/cmake-4.5/Modules/CMakeLanguageInformation.cmake:
-
-C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:
-
-C:/msys64/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/error_constants.h:
-
-C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateConfig.cmake:
-
-C:/Qt/6.12.0/mingw_64/include/QtCore/q20bit.h:
-
-C:/msys64/mingw64/include/c++/16.2.0/chrono:
-
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicCMakeIncludeGuardHelpers.cmake:
 
 C:/msys64/mingw64/include/_timeval.h:
@@ -693,13 +716,35 @@ C:/msys64/mingw64/include/c++/16.2.0/bits/invoke.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/parse_numbers.h:
 
+C:/msys64/mingw64/include/c++/16.2.0/chrono:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/q20bit.h:
+
+C:/Program\ Files/CMake/share/cmake-4.5/Modules/CMakeLanguageInformation.cmake:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/qbytearrayalgorithms.h:
+
+C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:
+
+C:/msys64/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/error_constants.h:
+
+C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateConfig.cmake:
+
 C:/Qt/6.12.0/mingw_64/include/QtCore/qtclasshelpermacros.h:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QGifPluginTargets-relwithdebinfo.cmake:
 
 C:/Program\ Files/CMake/share/cmake-4.5/Modules/CMakeGenericSystem.cmake:
 
+C:/Qt/6.12.0/mingw_64/include/QtCore/qurl.h:
+
 C:/Program\ Files/CMake/share/cmake-4.5/Modules/CMakeSystemSpecificInformation.cmake:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/QList:
+
+C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointMinGW32Target.cmake:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/QEvent:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicSbomExternalReferenceHelpers.cmake:
 
@@ -717,12 +762,6 @@ C:/msys64/mingw64/include/c++/16.2.0/bits/align.h:
 
 C:/Program\ Files/CMake/share/cmake-4.5/Modules/CheckCXXSourceCompiles.cmake:
 
-C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QSvgPluginTargets-relwithdebinfo.cmake:
-
-C:/Qt/6.12.0/mingw_64/include/QtCore/qatomic_cxx11.h:
-
-C:/Qt/6.12.0/mingw_64/include/QtCore/qtaggedpointer.h:
-
 C:/Program\ Files/CMake/share/cmake-4.5/Modules/CheckIncludeFileCXX.cmake:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/stdexcept_except.h:
@@ -735,6 +774,8 @@ C:/Qt/6.12.0/mingw_64/include/QtCore/q20type_traits.h:
 
 C:/Program\ Files/CMake/share/cmake-4.5/Modules/Compiler/GNU.cmake:
 
+C:/Qt/6.12.0/mingw_64/include/QtCore/QObject:
+
 C:/Program\ Files/CMake/share/cmake-4.5/Modules/FindPackageHandleStandardArgs.cmake:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qconstructormacros.h:
@@ -742,6 +783,8 @@ C:/Qt/6.12.0/mingw_64/include/QtCore/qconstructormacros.h:
 C:/Program\ Files/CMake/share/cmake-4.5/Modules/FindPackageMessage.cmake:
 
 C:/Program\ Files/CMake/share/cmake-4.5/Modules/FindThreads.cmake:
+
+C:/Qt/6.12.0/mingw_64/include/QtGui/qpointingdevice.h:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QWindowsDirect2DIntegrationPluginConfig.cmake:
 
@@ -756,6 +799,14 @@ C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTarget
 C:/msys64/mingw64/include/c++/16.2.0/bits/stl_construct.h:
 
 C:/Program\ Files/CMake/share/cmake-4.5/Modules/FindVulkan.cmake:
+
+C:/msys64/mingw64/include/c++/16.2.0/tr1/bessel_function.tcc:
+
+C:/msys64/mingw64/include/_mingw_mac.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/QSizeF:
+
+C:/Users/39346/projects/C++/Qt/ClickCounter/mainwindow.h:
 
 C:/Program\ Files/CMake/share/cmake-4.5/Modules/GNUInstallDirs.cmake:
 
@@ -783,6 +834,12 @@ C:/msys64/mingw64/include/c++/16.2.0/tr1/special_function_util.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qarraydataops.h:
 
+C:/msys64/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/atomic_word.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/qabstracteventdispatcher.h:
+
+C:/msys64/mingw64/include/_mingw.h:
+
 C:/Qt/6.12.0/mingw_64/include/QtCore/qflags.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/q17memory.h:
@@ -792,8 +849,6 @@ C:/Program\ Files/CMake/share/cmake-4.5/Modules/Internal/CheckCommon.cmake:
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicAppleHelpers.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QICOPluginTargets.cmake:
-
-C:/Qt/6.12.0/mingw_64/include/QtCore/qatomic.h:
 
 C:/Program\ Files/CMake/share/cmake-4.5/Modules/Internal/CheckCompilerFlag.cmake:
 
@@ -829,15 +884,25 @@ C:/Program\ Files/CMake/share/cmake-4.5/Modules/Platform/Windows-GNU-CXX.cmake:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/move.h:
 
+C:/Qt/6.12.0/mingw_64/include/QtCore/QRect:
+
+C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfigExtras.cmake:
+
 C:/Program\ Files/CMake/share/cmake-4.5/Modules/Platform/Windows-Initialize.cmake:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/stringfwd.h:
 
+C:/Qt/6.12.0/mingw_64/include/QtCore/qdeadlinetimer.h:
+
 C:/Program\ Files/CMake/share/cmake-4.5/Modules/Platform/Windows.cmake:
 
-C:/Qt/6.12.0/mingw_64/include/QtCore/qbytearray.h:
+C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QICOPluginConfig.cmake:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/QSize:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/q20functional.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/qbytearray.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qalloc.h:
 
@@ -865,19 +930,29 @@ C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QGifPluginTargets.cmake:
 
 C:/msys64/mingw64/include/c++/16.2.0/pstl/pstl_config.h:
 
-C:/Qt/6.12.0/mingw_64/include/QtCore/qtformat_impl.h:
-
 C:/msys64/mingw64/include/c++/16.2.0/bits/unordered_map.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/qtformat_impl.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qassert.h:
 
-C:/msys64/mingw64/include/c++/16.2.0/bits/uses_allocator.h:
+C:/Qt/6.12.0/mingw_64/include/QtCore/qatomic.h:
+
+C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QSvgPluginTargets-relwithdebinfo.cmake:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/qatomic_cxx11.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/qtaggedpointer.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qbasicatomic.h:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginAdditionalTargetInfo.cmake:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/stl_iterator_base_funcs.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/qbasictimer.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/qtextstream.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qbindingstorage.h:
 
@@ -913,8 +988,6 @@ C:/msys64/mingw64/include/c++/16.2.0/iterator:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qcompilerdetection.h:
 
-C:/Users/39346/projects/C++/esperimenti/ClickCounter/mainwindow.cpp:
-
 C:/Qt/6.12.0/mingw_64/include/QtCore/qcontainerfwd.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/list.tcc:
@@ -928,6 +1001,22 @@ C:/msys64/mingw64/include/c++/16.2.0/optional:
 C:/msys64/mingw64/include/c++/16.2.0/bits/hashtable_policy.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qcontiguouscache.h:
+
+C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicGitHelpers.cmake:
+
+C:/msys64/mingw64/include/c++/16.2.0/ext/concurrence.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/qcoreapplication.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/qcoreapplication_platform.h:
+
+C:/msys64/mingw64/include/c++/16.2.0/bits/shared_ptr_atomic.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtGui/qimage.h:
+
+C:/msys64/mingw64/include/c++/16.2.0/bits/exception_defines.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/qcoreevent.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qdarwinhelpers.h:
 
@@ -943,11 +1032,17 @@ C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicSbomCpeHelpers.cmake:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qdebug.h:
 
-C:/Qt/6.12.0/mingw_64/include/QtCore/qendian.h:
+C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicJsonHelpers.cmake:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/stl_tree.h:
 
-C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicJsonHelpers.cmake:
+C:/Qt/6.12.0/mingw_64/include/QtCore/qendian.h:
+
+C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicCMakeHelpers.cmake:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/qeventloop.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/qmap.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qmalloc.h:
 
@@ -989,11 +1084,11 @@ C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicPluginHelpers.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake:
 
-C:/Qt/6.12.0/mingw_64/include/QtCore/qhashfunctions.h:
-
 C:/msys64/mingw64/include/c++/16.2.0/cstdint:
 
-C:/msys64/mingw64/include/c++/16.2.0/bits/stl_set.h:
+C:/Qt/6.12.0/mingw_64/include/QtCore/qhashfunctions.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/qiodevice.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qiodevicebase.h:
 
@@ -1013,7 +1108,11 @@ C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsAdditionalTargetInfo.cm
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qline.h:
 
+C:/Qt/6.12.0/mingw_64/include/QtCore/qnativeinterface.h:
+
 C:/Qt/6.12.0/mingw_64/include/QtCore/qlist.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/qlocale.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/tr1/legendre_function.tcc:
 
@@ -1021,9 +1120,7 @@ C:/Qt/6.12.0/mingw_64/include/QtCore/qlogging.h:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets-relwithdebinfo.cmake:
 
-C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicCMakeHelpers.cmake:
-
-C:/Qt/6.12.0/mingw_64/include/QtCore/qmap.h:
+C:/Qt/6.12.0/mingw_64/include/QtGui/qvectornd.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qmargins.h:
 
@@ -1039,11 +1136,13 @@ C:/Qt/6.12.0/mingw_64/include/QtCore/qobjectdefs_impl.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qnamespace.h:
 
-C:/Qt/6.12.0/mingw_64/include/QtCore/qnumeric.h:
+C:/Qt/6.12.0/mingw_64/include/QtGui/qvector2d.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/qttranslation.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/climits:
 
-C:/Qt/6.12.0/mingw_64/include/QtCore/qttranslation.h:
+C:/Qt/6.12.0/mingw_64/include/QtCore/qnumeric.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qobject.h:
 
@@ -1054,6 +1153,8 @@ C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfig.cmake:
 C:/msys64/mingw64/include/c++/16.2.0/bits/memory_resource.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/gthr-default.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtWidgets/QPushButton:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QWindowsIntegrationPluginTargets-relwithdebinfo.cmake:
 
@@ -1087,6 +1188,8 @@ C:/Qt/6.12.0/mingw_64/include/QtCore/qshareddata.h:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QWindowsDirect2DIntegrationPluginTargets.cmake:
 
+C:/Users/39346/projects/C++/Qt/ClickCounter/ovrBtn.cpp:
+
 C:/msys64/mingw64/include/c++/16.2.0/bits/atomic_base.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/concept_check.h:
@@ -1111,9 +1214,9 @@ C:/Qt/6.12.0/mingw_64/include/QtCore/qspan.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qstdlibdetection.h:
 
-C:/Qt/6.12.0/mingw_64/include/QtCore/qstring.h:
-
 C:/msys64/mingw64/include/c++/16.2.0/bits/uses_allocator_args.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtCore/qstring.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qtconfigmacros.h:
 
@@ -1167,13 +1270,13 @@ C:/msys64/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/stdint.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qtdeprecationdefinitions.h:
 
+C:/Users/39346/projects/C++/Qt/ClickCounter/ovrBtn.h:
+
 C:/Qt/6.12.0/mingw_64/include/QtCore/qtdeprecationmarkers.h:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qtenvironmentvariables.h:
-
-C:/Qt/6.12.0/mingw_64/include/QtCore/qtextstream.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/new:
 
@@ -1196,6 +1299,8 @@ C:/Qt/6.12.0/mingw_64/include/QtCore/qtresource.h:
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Core/Qt6CoreAdditionalTargetInfo.cmake:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qttypetraits.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtGui/qguiapplication_platform.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qtversion.h:
 
@@ -1225,19 +1330,37 @@ C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargetsPrecheck.c
 
 C:/Qt/6.12.0/mingw_64/include/QtCore/qyieldcpu.h:
 
+C:/Qt/6.12.0/mingw_64/include/QtGui/QEnterEvent:
+
+C:/Qt/6.12.0/mingw_64/include/QtGui/QTransform:
+
 C:/msys64/mingw64/include/c++/16.2.0/bits/alloc_traits.h:
 
 C:/msys64/mingw64/include/corecrt_wconio.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtGui/qbrush.h:
 
-C:/msys64/mingw64/include/c++/16.2.0/bits/stdexcept_throwfwd.h:
-
 C:/msys64/mingw64/include/c++/16.2.0/cerrno:
+
+C:/msys64/mingw64/include/c++/16.2.0/bits/stdexcept_throwfwd.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtGui/qcolor.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/cxxabi_init_exception.h:
+
+C:/msys64/mingw64/include/c++/16.2.0/ctime:
+
+C:/Qt/6.12.0/mingw_64/include/QtGui/qevent.h:
+
+C:/msys64/mingw64/include/c++/16.2.0/bits/postypes.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtGui/qeventpoint.h:
+
+C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargetsPrecheck.cmake:
+
+C:/msys64/mingw64/include/c++/16.2.0/bits/unordered_set.h:
+
+C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QSvgPluginConfig.cmake:
 
 C:/Qt/6.12.0/mingw_64/include/QtGui/qfont.h:
 
@@ -1245,19 +1368,25 @@ C:/msys64/mingw64/include/c++/16.2.0/bits/memoryfwd.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtGui/qfontinfo.h:
 
-C:/Qt/6.12.0/mingw_64/include/QtGui/qkeysequence.h:
-
 C:/msys64/mingw64/include/c++/16.2.0/bits/vector.tcc:
+
+C:/Qt/6.12.0/mingw_64/include/QtGui/qkeysequence.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtGui/qfontmetrics.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtGui/qfontvariableaxis.h:
 
+C:/Qt/6.12.0/mingw_64/include/QtGui/qguiapplication.h:
+
 C:/Qt/6.12.0/mingw_64/include/QtGui/qicon.h:
 
-C:/msys64/mingw64/include/c++/16.2.0/bits/shared_ptr_atomic.h:
+C:/msys64/mingw64/include/_mingw_stdarg.h:
 
-C:/Qt/6.12.0/mingw_64/include/QtGui/qimage.h:
+C:/msys64/mingw64/include/c++/16.2.0/bits/exception_ptr.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtGui/qinputmethod.h:
+
+C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/Qt6ConfigVersion.cmake:
 
 C:/msys64/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/c++config.h:
 
@@ -1279,6 +1408,12 @@ C:/msys64/mingw64/include/signal.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtGui/qrgba64.h:
 
+C:/Qt/6.12.0/mingw_64/include/QtGui/qscreen.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtGui/qscreen_platform.h:
+
+C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicSbomQtEntityHelpers.cmake:
+
 C:/Qt/6.12.0/mingw_64/include/QtGui/qtguiexports.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/node_handle.h:
@@ -1291,23 +1426,25 @@ C:/msys64/mingw64/include/c++/16.2.0/bits/locale_classes.tcc:
 
 C:/Qt/6.12.0/mingw_64/include/QtGui/qtransform.h:
 
-C:/msys64/mingw64/include/limits.h:
-
-C:/msys64/mingw64/include/c++/16.2.0/bits/stl_tempbuf.h:
-
 C:/Qt/6.12.0/mingw_64/include/QtGui/qwindowdefs.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtWidgets/QMainWindow:
 
 C:/msys64/mingw64/include/c++/16.2.0/atomic:
 
+C:/msys64/mingw64/include/c++/16.2.0/type_traits:
+
+C:/Qt/6.12.0/mingw_64/include/QtWidgets/qabstractbutton.h:
+
 C:/Qt/6.12.0/mingw_64/include/QtWidgets/qmainwindow.h:
 
 CMakeFiles/4.5.1/CMakeCXXCompiler.cmake:
 
-C:/Qt/6.12.0/mingw_64/include/QtWidgets/qsizepolicy.h:
+C:/Qt/6.12.0/mingw_64/include/QtWidgets/qpushbutton.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/unique_ptr.h:
+
+C:/Qt/6.12.0/mingw_64/include/QtWidgets/qsizepolicy.h:
 
 C:/Qt/6.12.0/mingw_64/include/QtWidgets/qtabwidget.h:
 
@@ -1323,23 +1460,19 @@ C:/Qt/6.12.0/mingw_64/include/QtWidgets/qtwidgetsglobal.h:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginTargetsPrecheck.cmake:
 
-C:/Qt/6.12.0/mingw_64/include/QtWidgets/qwidget.h:
-
 C:/msys64/mingw64/include/c++/16.2.0/cwchar:
+
+C:/Qt/6.12.0/mingw_64/include/QtWidgets/qwidget.h:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/FindWrapAtomic.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/Qt6ConfigExtras.cmake:
 
-C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargets-relwithdebinfo.cmake:
-
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake:
 
-C:/msys64/mingw64/include/_mingw_stdarg.h:
+C:/Users/39346/projects/C++/Qt/ClickCounter/main.cpp:
 
-C:/msys64/mingw64/include/c++/16.2.0/bits/exception_ptr.h:
-
-C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/Qt6ConfigVersion.cmake:
+C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargets-relwithdebinfo.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/Qt6ConfigVersionImpl.cmake:
 
@@ -1362,6 +1495,10 @@ C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateAdditio
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/Qt6TargetsPrecheck.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QWindowsDirect2DIntegrationPluginAdditionalTargetInfo.cmake:
+
+C:/msys64/mingw64/include/c++/16.2.0/utility:
+
+C:/Users/39346/projects/C++/Qt/ClickCounter/CMakeLists.txt:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/Qt6VersionlessAliasTargets.cmake:
 
@@ -1386,8 +1523,6 @@ C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicExternalProjectHelpers.cmake:
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfigVersion.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicFinalizerHelpers.cmake:
-
-C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicGitHelpers.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicPluginHelpers_v2.cmake:
 
@@ -1417,8 +1552,6 @@ C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicSbomOpsHelpers.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicSbomPythonHelpers.cmake:
 
-C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicSbomQtEntityHelpers.cmake:
-
 CMakeFiles/4.5.1/CMakeSystem.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicSbomRelationshipHelpers.cmake:
@@ -1435,8 +1568,6 @@ C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicWindowsHelpers.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfig.cmake:
 
-C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfigExtras.cmake:
-
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Core/Qt6CoreVersionlessAliasTargets.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfig.cmake:
@@ -1450,8 +1581,6 @@ C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsDependencies.cmake:
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargets.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsVersionlessTargets.cmake:
-
-C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointMinGW32Target.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6GuiConfigVersion.cmake:
 
@@ -1492,8 +1621,6 @@ C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6GuiPlugins.cmake:
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QGifPluginTargetsPrecheck.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QICOPluginAdditionalTargetInfo.cmake:
-
-C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QICOPluginConfig.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QICOPluginTargets-relwithdebinfo.cmake:
 
@@ -1543,12 +1670,6 @@ C:/msys64/mingw64/include/c++/16.2.0/bits/enable_special_members.h:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QSvgPluginAdditionalTargetInfo.cmake:
 
-C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QSvgPluginConfig.cmake:
-
-C:/msys64/mingw64/include/c++/16.2.0/bits/unordered_set.h:
-
-C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargetsPrecheck.cmake:
-
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QSvgPluginTargetsPrecheck.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginAdditionalTargetInfo.cmake:
@@ -1581,9 +1702,9 @@ C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsMacros.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsTargets.cmake:
 
-C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsTargetsPrecheck.cmake:
-
 C:/msys64/mingw64/include/c++/16.2.0/bits/string_view.tcc:
+
+C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsTargetsPrecheck.cmake:
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsVersionlessAliasTargets.cmake:
 
@@ -1595,27 +1716,11 @@ C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsDependencies.cmak
 
 C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake:
 
-C:/msys64/mingw64/include/c++/16.2.0/tr1/exp_integral.tcc:
-
-C:/Users/39346/projects/C++/esperimenti/ClickCounter/CMakeLists.txt:
-
 CMakeFiles/4.5.1/CMakeRCCompiler.cmake:
 
 MyQtApp_autogen/moc_predefs.h:
 
-C:/Users/39346/projects/C++/esperimenti/ClickCounter/main.cpp:
-
-C:/msys64/mingw64/include/c++/16.2.0/bits/predefined_ops.h:
-
-C:/Users/39346/projects/C++/esperimenti/ClickCounter/mainwindow.h:
-
-C:/msys64/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/atomic_word.h:
-
-C:/msys64/mingw64/include/_mingw.h:
-
-C:/msys64/mingw64/include/c++/16.2.0/tr1/bessel_function.tcc:
-
-C:/msys64/mingw64/include/_mingw_mac.h:
+C:/Users/39346/projects/C++/Qt/ClickCounter/mainwindow.cpp:
 
 C:/msys64/mingw64/include/_mingw_secapi.h:
 
@@ -1629,11 +1734,11 @@ C:/msys64/mingw64/include/c++/16.2.0/array:
 
 C:/msys64/mingw64/include/c++/16.2.0/backward/binders.h:
 
+C:/msys64/mingw64/include/c++/16.2.0/concepts:
+
 C:/msys64/mingw64/include/c++/16.2.0/bits/algorithmfwd.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/stl_list.h:
-
-C:/msys64/mingw64/include/c++/16.2.0/concepts:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/allocated_ptr.h:
 
@@ -1641,9 +1746,9 @@ C:/msys64/mingw64/include/c++/16.2.0/ratio:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/basic_string.tcc:
 
-C:/msys64/mingw64/include/c++/16.2.0/bits/charconv.h:
-
 C:/msys64/mingw64/include/c++/16.2.0/cstdlib:
+
+C:/msys64/mingw64/include/c++/16.2.0/bits/charconv.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/tr1/poly_laguerre.tcc:
 
@@ -1654,8 +1759,6 @@ C:/msys64/mingw64/include/c++/16.2.0/bits/cpp_type_traits.h:
 C:/msys64/mingw64/include/c++/16.2.0/bits/erase_if.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/exception.h:
-
-C:/msys64/mingw64/include/c++/16.2.0/bits/exception_defines.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/hash_bytes.h:
 
@@ -1669,9 +1772,7 @@ C:/msys64/mingw64/include/c++/16.2.0/bits/new_allocator.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/new_throw.h:
 
-C:/msys64/mingw64/include/c++/16.2.0/bits/postypes.h:
-
-C:/msys64/mingw64/include/c++/16.2.0/ctime:
+C:/msys64/mingw64/include/c++/16.2.0/bits/predefined_ops.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/ptr_traits.h:
 
@@ -1679,9 +1780,9 @@ C:/msys64/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/gthr.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/refwrap.h:
 
-C:/msys64/mingw64/include/c++/16.2.0/bits/shared_ptr.h:
-
 C:/msys64/mingw64/include/c++/16.2.0/bits/streambuf_iterator.h:
+
+C:/msys64/mingw64/include/c++/16.2.0/bits/shared_ptr.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/shared_ptr_base.h:
 
@@ -1697,9 +1798,9 @@ C:/msys64/mingw64/include/c++/16.2.0/bits/stl_bvector.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/stl_heap.h:
 
-C:/msys64/mingw64/include/c++/16.2.0/bits/stl_iterator.h:
-
 C:/msys64/mingw64/include/c++/16.2.0/cmath:
+
+C:/msys64/mingw64/include/c++/16.2.0/bits/stl_iterator.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/stl_map.h:
 
@@ -1708,6 +1809,12 @@ C:/msys64/mingw64/include/c++/16.2.0/bits/stl_multimap.h:
 C:/msys64/mingw64/include/c++/16.2.0/bits/stl_pair.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/stl_raw_storage_iter.h:
+
+C:/msys64/mingw64/include/c++/16.2.0/bits/stl_set.h:
+
+C:/msys64/mingw64/include/limits.h:
+
+C:/msys64/mingw64/include/c++/16.2.0/bits/stl_tempbuf.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/stl_uninitialized.h:
 
@@ -1718,6 +1825,8 @@ C:/msys64/mingw64/include/c++/16.2.0/bits/stream_iterator.h:
 C:/msys64/mingw64/include/c++/16.2.0/bits/streambuf.tcc:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/uniform_int_dist.h:
+
+C:/msys64/mingw64/include/c++/16.2.0/bits/uses_allocator.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/bits/utility.h:
 
@@ -1748,8 +1857,6 @@ C:/msys64/mingw64/include/c++/16.2.0/ext/aligned_buffer.h:
 C:/msys64/mingw64/include/c++/16.2.0/ext/alloc_traits.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/ext/atomicity.h:
-
-C:/msys64/mingw64/include/c++/16.2.0/ext/concurrence.h:
 
 C:/msys64/mingw64/include/c++/16.2.0/ext/numeric_traits.h:
 
@@ -1787,6 +1894,8 @@ C:/msys64/mingw64/include/c++/16.2.0/system_error:
 
 C:/msys64/mingw64/include/c++/16.2.0/tr1/beta_function.tcc:
 
+C:/msys64/mingw64/include/c++/16.2.0/tr1/exp_integral.tcc:
+
 C:/msys64/mingw64/include/c++/16.2.0/tr1/hypergeometric.tcc:
 
 C:/msys64/mingw64/include/c++/16.2.0/tr1/modified_bessel_func.tcc:
@@ -1795,13 +1904,9 @@ C:/msys64/mingw64/include/c++/16.2.0/tr1/poly_hermite.tcc:
 
 C:/msys64/mingw64/include/c++/16.2.0/tuple:
 
-C:/msys64/mingw64/include/c++/16.2.0/type_traits:
-
 C:/msys64/mingw64/include/c++/16.2.0/typeinfo:
 
 C:/msys64/mingw64/include/c++/16.2.0/unordered_map:
-
-C:/msys64/mingw64/include/c++/16.2.0/utility:
 
 C:/msys64/mingw64/include/c++/16.2.0/variant:
 

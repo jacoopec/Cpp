@@ -16,7 +16,6 @@ int main() {
     int value = 10;
 
     std::jthread t(increment, std::ref(value));
-    t.join();
 
     std::cout << value; // 11
 }

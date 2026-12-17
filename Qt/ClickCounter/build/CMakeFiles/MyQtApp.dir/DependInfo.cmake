@@ -8,9 +8,10 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/MyQtApp_autogen/mocs_compilation.cpp" "CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.obj" "gcc" "CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.obj.d"
-  "C:/Users/39346/projects/C++/esperimenti/ClickCounter/main.cpp" "CMakeFiles/MyQtApp.dir/main.cpp.obj" "gcc" "CMakeFiles/MyQtApp.dir/main.cpp.obj.d"
-  "C:/Users/39346/projects/C++/esperimenti/ClickCounter/mainwindow.cpp" "CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj" "gcc" "CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj.d"
+  "C:/Users/39346/projects/C++/Qt/ClickCounter/build/MyQtApp_autogen/mocs_compilation.cpp" "CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.obj" "gcc" "CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.obj.d"
+  "C:/Users/39346/projects/C++/Qt/ClickCounter/main.cpp" "CMakeFiles/MyQtApp.dir/main.cpp.obj" "gcc" "CMakeFiles/MyQtApp.dir/main.cpp.obj.d"
+  "C:/Users/39346/projects/C++/Qt/ClickCounter/mainwindow.cpp" "CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj" "gcc" "CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj.d"
+  "C:/Users/39346/projects/C++/Qt/ClickCounter/ovrBtn.cpp" "CMakeFiles/MyQtApp.dir/ovrBtn.cpp.obj" "gcc" "CMakeFiles/MyQtApp.dir/ovrBtn.cpp.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

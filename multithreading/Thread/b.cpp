@@ -1,24 +1,26 @@
-#include "../cppHeaders.h"
+#include "includes.h"
 
-class Baracca{
-    public:
-        void operator()(int x){
-            while(x-->0){std::cout << x << std::endl;}
-        }
-        static void run(int x--){
-            while(x-->0){std::cout << x << std::endl;}
-        }
-};
-
-int main(){
-    std::thread t([](int x){while(x >0){ std::cout << "x--" << x-- << " x " << x << " --x" << --x << std::endl;}}, 20);
-    t.join();
-    //-------------------------------
-    std::thread t2(&Base::run,  20);
-    t2.join();
-    //-------------------------------
-    Base b;
-    std::thread t3(&Base::run, &b, 20);
-    t3.join();
-    system("pause>nul");
+std::mutex mut;
+std::queue<data_chunk> data_queue;
+std::condition_variable data_cond;
+void data_preparation_thread(){
+    while(more_data_to_prepare()){
+        data_chunk const data=prepare_data();
+        std::lock_guard<std::mutex> lk(mut);
+        data_queue.push(data);
+        data_cond.notify_one();
+    }
+}
+void data_processing_thread(){
+    while(true){
+        std::unique_lock<std::mutex> lk(mut);
+        data_cond.wait(
+        lk,[]{return !data_queue.empty();});
+        data_chunk data=data_queue.front();
+        data_queue.pop();
+        lk.unlock();
+        process(data);
+        if(is_last_chunk(data))
+        break;
+    }
 }

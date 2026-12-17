@@ -1,4 +1,5 @@
-#include "../IOSTREAM/includes.h"
+#include <iostream>
+
 
 double function(double x){
     if(x < 0) throw "x minore di 0";

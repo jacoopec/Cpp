@@ -52,10 +52,10 @@ RM = "C:\Program Files\CMake\bin\cmake.exe" -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\39346\projects\C++\esperimenti\ClickCounter
+CMAKE_SOURCE_DIR = C:\Users\39346\projects\C++\Qt\ClickCounter
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\39346\projects\C++\esperimenti\ClickCounter\build
+CMAKE_BINARY_DIR = C:\Users\39346\projects\C++\Qt\ClickCounter\build
 
 # Utility rule file for MyQtApp_autogen.
 
@@ -70,9 +70,9 @@ CMakeFiles/MyQtApp_autogen: MyQtApp_autogen/timestamp
 MyQtApp_autogen/timestamp: C:/Qt/6.12.0/mingw_64/bin/moc.exe
 MyQtApp_autogen/timestamp: C:/Qt/6.12.0/mingw_64/bin/uic.exe
 MyQtApp_autogen/timestamp: CMakeFiles/MyQtApp_autogen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target MyQtApp"
-	"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autogen C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/CMakeFiles/MyQtApp_autogen.dir/AutogenInfo.json ""
-	"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/39346/projects/C++/esperimenti/ClickCounter/build/MyQtApp_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target MyQtApp"
+	"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autogen C:/Users/39346/projects/C++/Qt/ClickCounter/build/CMakeFiles/MyQtApp_autogen.dir/AutogenInfo.json ""
+	"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/39346/projects/C++/Qt/ClickCounter/build/MyQtApp_autogen/timestamp
 
 CMakeFiles/MyQtApp_autogen.dir/codegen:
 .PHONY : CMakeFiles/MyQtApp_autogen.dir/codegen
@@ -91,6 +91,6 @@ CMakeFiles/MyQtApp_autogen.dir/clean:
 .PHONY : CMakeFiles/MyQtApp_autogen.dir/clean
 
 CMakeFiles/MyQtApp_autogen.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\39346\projects\C++\esperimenti\ClickCounter C:\Users\39346\projects\C++\esperimenti\ClickCounter C:\Users\39346\projects\C++\esperimenti\ClickCounter\build C:\Users\39346\projects\C++\esperimenti\ClickCounter\build C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles\MyQtApp_autogen.dir\DependInfo.cmake "--color=$(COLOR)" MyQtApp_autogen
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\39346\projects\C++\Qt\ClickCounter C:\Users\39346\projects\C++\Qt\ClickCounter C:\Users\39346\projects\C++\Qt\ClickCounter\build C:\Users\39346\projects\C++\Qt\ClickCounter\build C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles\MyQtApp_autogen.dir\DependInfo.cmake "--color=$(COLOR)" MyQtApp_autogen
 .PHONY : CMakeFiles/MyQtApp_autogen.dir/depend
 

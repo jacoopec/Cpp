@@ -53,10 +53,10 @@ RM = "C:\Program Files\CMake\bin\cmake.exe" -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\39346\projects\C++\esperimenti\ClickCounter
+CMAKE_SOURCE_DIR = C:\Users\39346\projects\C++\Qt\ClickCounter
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\39346\projects\C++\esperimenti\ClickCounter\build
+CMAKE_BINARY_DIR = C:\Users\39346\projects\C++\Qt\ClickCounter\build
 
 #=============================================================================
 # Directory level rules for the build root directory
@@ -87,14 +87,14 @@ CMakeFiles/MyQtApp.dir/all: CMakeFiles/MyQtApp_autogen.dir/all
 CMakeFiles/MyQtApp.dir/all: CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyQtApp.dir\build.make CMakeFiles/MyQtApp.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyQtApp.dir\build.make CMakeFiles/MyQtApp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles --progress-num=1,2,3,4 "Built target MyQtApp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles --progress-num=1,2,3,4,5 "Built target MyQtApp"
 .PHONY : CMakeFiles/MyQtApp.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/MyQtApp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles 5
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles 6
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/MyQtApp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles 0
 .PHONY : CMakeFiles/MyQtApp.dir/rule
 
 # Convenience name for target.
@@ -104,7 +104,7 @@ MyQtApp: CMakeFiles/MyQtApp.dir/rule
 # codegen rule for target.
 CMakeFiles/MyQtApp.dir/codegen: CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/codegen
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyQtApp.dir\build.make CMakeFiles/MyQtApp.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles --progress-num=1,2,3,4 "Finished codegen for target MyQtApp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles --progress-num=1,2,3,4,5 "Finished codegen for target MyQtApp"
 .PHONY : CMakeFiles/MyQtApp.dir/codegen
 
 # clean rule for target.
@@ -119,14 +119,14 @@ CMakeFiles/MyQtApp.dir/clean:
 CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyQtApp_autogen_timestamp_deps.dir\build.make CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyQtApp_autogen_timestamp_deps.dir\build.make CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles --progress-num= "Built target MyQtApp_autogen_timestamp_deps"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles --progress-num= "Built target MyQtApp_autogen_timestamp_deps"
 .PHONY : CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles 0
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles 0
 .PHONY : CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/rule
 
 # Convenience name for target.
@@ -136,7 +136,7 @@ MyQtApp_autogen_timestamp_deps: CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/ru
 # codegen rule for target.
 CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyQtApp_autogen_timestamp_deps.dir\build.make CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles --progress-num= "Finished codegen for target MyQtApp_autogen_timestamp_deps"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles --progress-num= "Finished codegen for target MyQtApp_autogen_timestamp_deps"
 .PHONY : CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/codegen
 
 # clean rule for target.
@@ -151,14 +151,14 @@ CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/clean:
 CMakeFiles/MyQtApp_autogen.dir/all: CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyQtApp_autogen.dir\build.make CMakeFiles/MyQtApp_autogen.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyQtApp_autogen.dir\build.make CMakeFiles/MyQtApp_autogen.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles --progress-num=5 "Built target MyQtApp_autogen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles --progress-num=6 "Built target MyQtApp_autogen"
 .PHONY : CMakeFiles/MyQtApp_autogen.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/MyQtApp_autogen.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles 1
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles 1
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/MyQtApp_autogen.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles 0
 .PHONY : CMakeFiles/MyQtApp_autogen.dir/rule
 
 # Convenience name for target.
@@ -168,7 +168,7 @@ MyQtApp_autogen: CMakeFiles/MyQtApp_autogen.dir/rule
 # codegen rule for target.
 CMakeFiles/MyQtApp_autogen.dir/codegen: CMakeFiles/MyQtApp_autogen_timestamp_deps.dir/codegen
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\MyQtApp_autogen.dir\build.make CMakeFiles/MyQtApp_autogen.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\39346\projects\C++\esperimenti\ClickCounter\build\CMakeFiles --progress-num=5 "Finished codegen for target MyQtApp_autogen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\39346\projects\C++\Qt\ClickCounter\build\CMakeFiles --progress-num=6 "Finished codegen for target MyQtApp_autogen"
 .PHONY : CMakeFiles/MyQtApp_autogen.dir/codegen
 
 # clean rule for target.

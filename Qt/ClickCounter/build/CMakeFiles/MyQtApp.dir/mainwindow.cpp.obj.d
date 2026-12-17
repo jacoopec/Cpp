@@ -1,6 +1,6 @@
 CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj: \
- C:\Users\39346\projects\C++\esperimenti\ClickCounter\mainwindow.cpp \
- C:\Users\39346\projects\C++\esperimenti\ClickCounter\mainwindow.h \
+ C:\Users\39346\projects\C++\Qt\ClickCounter\mainwindow.cpp \
+ C:\Users\39346\projects\C++\Qt\ClickCounter\mainwindow.h \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/QMainWindow \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qmainwindow.h \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
@@ -396,16 +396,45 @@ CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj: \
  C:/Qt/6.12.0/mingw_64/include/QtGui/qcursor.h \
  C:/Qt/6.12.0/mingw_64/include/QtGui/qbitmap.h \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qtabwidget.h \
+ C:\Users\39346\projects\C++\Qt\ClickCounter\ovrBtn.h \
+ C:/Qt/6.12.0/mingw_64/include/QtWidgets/QPushButton \
+ C:/Qt/6.12.0/mingw_64/include/QtWidgets/qpushbutton.h \
+ C:/Qt/6.12.0/mingw_64/include/QtWidgets/qabstractbutton.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/QEnterEvent \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qevent.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qcoreevent.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qbasictimer.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qabstracteventdispatcher.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qeventloop.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qdeadlinetimer.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qiodevice.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qurl.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qeventpoint.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qvector2d.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qvectornd.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qpointingdevice.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qinputdevice.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qscreen.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/QList \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/QObject \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/QRect \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/QSize \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/QSizeF \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/QTransform \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qnativeinterface.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qscreen_platform.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qguiapplication.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qcoreapplication.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qcoreapplication_platform.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qinputmethod.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qlocale.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/qguiapplication_platform.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/QEvent \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/QLabel \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qlabel.h \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qframe.h \
  C:/Qt/6.12.0/mingw_64/include/QtGui/qpicture.h \
- C:/Qt/6.12.0/mingw_64/include/QtCore/qiodevice.h \
  C:/Qt/6.12.0/mingw_64/include/QtGui/qtextdocument.h \
- C:/Qt/6.12.0/mingw_64/include/QtCore/qurl.h \
- C:/Qt/6.12.0/mingw_64/include/QtWidgets/QPushButton \
- C:/Qt/6.12.0/mingw_64/include/QtWidgets/qpushbutton.h \
- C:/Qt/6.12.0/mingw_64/include/QtWidgets/qabstractbutton.h \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/QVBoxLayout \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qboxlayout.h \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qlayout.h \
